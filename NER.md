@@ -25,6 +25,11 @@ You can invoke training like this:
       -e 40 -l 0.01 -w 5 -n 300 -v
 
 # Tagging
+You can invoke the same script for tagging a file:
+
+    dl-ner.py ner.dnn < input
+
+where `ner.dnn` is a model produced by training and `input` is a file containing one token per line with an empty line to separate sentences.
 
 # Usage
 
