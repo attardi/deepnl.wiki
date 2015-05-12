@@ -1,5 +1,12 @@
+# Training
+
 For training a NER tagger, you need to supply the word embeddings, their vocabulary and the training corpus annotated in tab-separated format, one token per line. The last field should be the NE tag in IOB notation.
 Sentences should be separated by an empty line.
+Word embeddings are accepted in three formats:
+
+1. SENNA, two separate files: lowercased vocabulary and embeddings
+1. polyglot (word2vectors), two separate files: vocabulary and embeddings
+1. word2vec, single file, containing initial line with counts and size, and then one word per line followed by its weights
 
 Optionally you can supply a gazetteer, containing a list of entities in each of the categories.
 The format of the gazetteer is just an entity per line, with the class name at the beginning, separated by a tab, like this:
@@ -16,6 +23,10 @@ You can invoke training like this:
       --vocab vocab.txt --vectors vectors.txt \
       --caps --suffix --suffixes --gazetteer eng.list \
       -e 40 -l 0.01 -w 5 -n 300 -v
+
+# Tagging
+
+# Usage
 
 The full invocation options are:
 
