@@ -1,6 +1,8 @@
 Welcome to the deepnl wiki!
 
-#Predefined scripts
+## Predefined scripts
 
-## [NER](https://github.com/attardi/deepnl/wiki/NER)
-## POS
+### [NER](https://github.com/attardi/deepnl/wiki/NER)
+### POS
+
+## [Feature Extractors](https://github.com/attardi/deepnl/wiki/Feature_Extractors)
