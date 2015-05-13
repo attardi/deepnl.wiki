@@ -5,4 +5,4 @@ Welcome to the deepnl wiki!
 ### [NER](https://github.com/attardi/deepnl/wiki/NER)
 ### POS
 
-## [Feature Extractors](https://github.com/attardi/deepnl/wiki/Feature_Extractors)
+## [Feature Extractors](https://github.com/attardi/deepnl/wiki/Feature-Extractors)
