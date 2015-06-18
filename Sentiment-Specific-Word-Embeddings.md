@@ -18,7 +18,7 @@ If you are using `word2vect` embeddings, the script should be invoked like this:
 
     dl-sentiwords.py training.tsv --vectors vectors.txt --variant wod2vec
 
-while if you are using DeepNL embeddings you must supply two separate files with words and vectors:
+while if you are using `DeepNL` embeddings you must supply two separate files with words and vectors:
 
     dl-sentiwords.py training.tsv --vocab words.txt --vectors vectors.txt
 
