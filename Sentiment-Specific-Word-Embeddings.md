@@ -1,5 +1,6 @@
 _Word embeddings_ are typically learned from unannotated plain text and provide a dense vector representation of syntactic/semantic aspects of a word.
 These representations though are not able to distinguish contrasting aspects of a word sense, for example sentiment polarity or opposite senses (e.g. high/low).
+
 In order to distinguish these contrasting aspects, one can use a training set of texts annotated with a specific polarity or sense, and specialize the generic word embeddings to take them into account.
 
 The script `dl-sentiwords.py` allows creating sentiment specific word embeddings.
@@ -8,6 +9,8 @@ You will need generic word embeddings created from texts with broad coverage, fo
 1. [word2vec](https://code.google.com/p/word2vec/)/[gensim](https://radimrehurek.com/gensim/models/word2vec.html)
 1. `dl-words.py`
 1. `dl-wordspca.py`
+
+You can extract the plain text from a Wikipedia dump using [https://github.com/attardi/wikiextractor](WikiExtractor).
 
 Then you need some training text annotated with polarity, for example sentiment annotated tweets.
 The tweets training file should be in the format of the [SemEval 2013 Sentiment Analysis in Twitter](https://www.cs.york.ac.uk/semeval-2013/task2/), i.e. one tweet per line, in the following format:
