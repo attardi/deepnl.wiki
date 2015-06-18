@@ -1,3 +1,7 @@
+_Word embeddings_ are typically learned from unannotated plain text and provide a dense vector representation of syntactic/semantic aspects of a word.
+These representations though are not able to distinguish contrasting aspects of a word sense, for example sentiment polarity or opposite senses (e.g. high/low).
+In order to distinguish these contrasting aspects, one can use a training set of texts annotated with a specific polarity or sense, and specialize the generic word embeddings to take them into account.
+
 The script `dl-sentiwords.py` allows creating sentiment specific word embeddings.
 You will need generic word embeddings created from texts with broad coverage, for example Wikipedia, using either:
 
