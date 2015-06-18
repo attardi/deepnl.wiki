@@ -1,18 +1,18 @@
 The script `dl-sentiwords.py` allows creating sentiment specific word embeddings.
 You will need generic word embeddings created from texts with broad coverage, for example Wikipedia, using either:
 
-1. word2vec/gensym
+1. [word2vec](https://code.google.com/p/word2vec/)/[gensim](https://radimrehurek.com/gensim/models/word2vec.html)
 1. `dl-words.py`
 1. `dl-wordspca.py`
 
 Then you need some training text annotated with polarity, for example sentiment annotated tweets.
 The tweets training file should be in the format of the [SemEval 2013 Sentiment Analysis in Twitter](https://www.cs.york.ac.uk/semeval-2013/task2/), i.e. one tweet per line, in the following format:
 
-    <SID><tab><UID><tab><START_WORD_POSITION><tab><END_WORD_POSITION><tab><positive|negative|neutral|objective><tab><TWITTER_MESSAGE>
+    <SID><tab><UID><tab><positive|negative|neutral|objective><tab><TWITTER_MESSAGE>
 
 Example:
 
-    100032373000896513	15486118	14	14	positive	Wow!! Lady Gaga is actually at the Britney Spears Femme Fatale Concert tonight!!! She still listens to her music!!!! WOW!!!
+    100032373000896513	15486118	positive	Wow!! Lady Gaga is actually at the Britney Spears Femme Fatale Concert tonight!!! She still listens to her music!!!! WOW!!!
 
 If you are using `word2vect` embeddings, the script should be invoked like this:
 
@@ -30,7 +30,7 @@ The classifier will typically use additional features, for example:
 
 1. polarity score of word/ngram from a lexicon
 1. number of positive/negative emoticons
-1. number of all capital words
+1. number of all capital words (WOW)
 1. number of negation words (no, none, nobody)
 1. number of elongated words
 1. number of elongated punctuations (!!, ??)
