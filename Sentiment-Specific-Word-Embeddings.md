@@ -10,7 +10,7 @@ You will need generic word embeddings created from texts with broad coverage, fo
 1. `dl-words.py`
 1. `dl-wordspca.py`
 
-You can extract the plain text from a Wikipedia dump using [https://github.com/attardi/wikiextractor](WikiExtractor).
+You can extract the plain text from a Wikipedia dump using [WikiExtractor](https://github.com/attardi/wikiextractor).
 
 Then you need some training text annotated with polarity, for example sentiment annotated tweets.
 The tweets training file should be in the format of the [SemEval 2013 Sentiment Analysis in Twitter](https://www.cs.york.ac.uk/semeval-2013/task2/), i.e. one tweet per line, in the following format:
