@@ -18,4 +18,4 @@ DeepNL provides a few standalone scripts that use the library to perform some ty
 # References
 
 1. Giuseppe Attardi. (2015). [DeepNL: a Deep Learning NLP pipeline](www.aclweb.org/anthology/W15-1515). Workshop on Vector Space Modeling for NLP, NAACL HLT 2015, Denver, Colorado (June 5, 2015).
-2. Attardi, G. (2015). 
+2. Attardi, Giuseppe. (2015). [Representation of Word Sentiment, Idioms and Senses](ceur-ws.org/Vol-1404/paper_21.pdf). Proc. of 6th Italian Information Retrieval Workshop (IIR 2015). Cagliari.
