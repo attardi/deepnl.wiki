@@ -1,5 +1,9 @@
 Welcome to the DeepNL wiki!
 
+If you use this software, please cite this paper in your publications:
+
+* Giuseppe Attardi. (2015). [DeepNL: a Deep Learning NLP pipeline](www.aclweb.org/anthology/W15-1515). Workshop on Vector Space Modeling for NLP, NAACL HLT 2015, Denver, Colorado (June 5, 2015).
+
 ## Predefined scripts
 DeepNL provides a few standalone scripts that use the library to perform some typical NLP tasks:
 * [[POS Tagger|POS-Tagger]]
@@ -10,3 +14,8 @@ DeepNL provides a few standalone scripts that use the library to perform some ty
 
 ## Architecture Overview
 ### [[Feature Extractors|Feature-Extractors]]
+
+# References
+
+1. Giuseppe Attardi. (2015). [DeepNL: a Deep Learning NLP pipeline](www.aclweb.org/anthology/W15-1515). Workshop on Vector Space Modeling for NLP, NAACL HLT 2015, Denver, Colorado (June 5, 2015).
+2. Attardi, G. (2015). 
