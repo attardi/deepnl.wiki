@@ -23,7 +23,7 @@ Example:
 
 If you are using `word2vect` embeddings, the script should be invoked like this:
 
-    dl-sentiwords.py training.tsv --vectors vectors.txt --variant wod2vec
+    dl-sentiwords.py training.tsv --vectors vectors.txt --variant word2vec
 
 while if you are using `DeepNL` embeddings you must supply two separate files with words and vectors:
 
